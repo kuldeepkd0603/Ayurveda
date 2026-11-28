@@ -91,3 +91,4 @@ Multi-level commission plans are regulated in India (Consumer Protection (Direct
 Get a CA / lawyer to review the plan before going live.
 "# ayurveda" 
 "# ayurveda" 
+"# ayurveda_web" 
