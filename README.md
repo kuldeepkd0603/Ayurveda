@@ -89,3 +89,4 @@ src/
 
 Multi-level commission plans are regulated in India (Consumer Protection (Direct Selling) Rules 2021, BUDS Act 2019).
 Get a CA / lawyer to review the plan before going live.
+"# ayurveda" 
